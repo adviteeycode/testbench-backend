@@ -1,0 +1,22 @@
+{"properties": [
+  {
+    "name": "judge0.api.key",
+    "type": "java.lang.String",
+    "description": "A description for 'judge0.api.key'"
+  },
+  {
+    "name": "judge0.api.host",
+    "type": "java.lang.String",
+    "description": "A description for 'judge0.api.host'"
+  },
+  {
+    "name": "judge0.url",
+    "type": "java.lang.String",
+    "description": "A description for 'judge0.url'"
+  },
+  {
+    "name": "judge0.api-key",
+    "type": "java.lang.String",
+    "description": "A description for 'judge0.api-key'"
+  }
+]}
